@@ -3,12 +3,6 @@ module device_select (
     output s0_sel_mem,
     output s1_sel_gpio,
     output s2_sel_uart
-    // output s3_sel,
-    // output s4_sel,
-    // output s5_sel,
-    // output s6_sel,
-    // output s7_sel,
-    // output s8_sel
 );
 
 
